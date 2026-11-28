@@ -23,4 +23,4 @@ npm start
 ## Author
 
 **Muhammad Hassan** — Frontend Developer (React.js, Next.js, TypeScript)
-📍 Riyadh, Saudi Arabia · [Portfolio](https://portfolio-nextjs-iota-dusky.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hassan-merndev/)
+📍 Riyadh, Saudi Arabia · [Portfolio](https://portfolio-nextjs-iota-dusky.vercel.app) · [LinkedIn](https://www.linkedin.com/in/muhammad-hassan-developer/)
