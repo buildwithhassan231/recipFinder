@@ -1,8 +1,26 @@
-# React + Vite
+# Recipe Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Find recipes by searching for a dish or ingredient. A React app that fetches recipe data from an API and displays it in a clean, searchable interface.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React**
+- **Axios** for API requests
+
+## Features
+
+- Search recipes by name or ingredient
+- Recipe cards with images and details
+- Responsive layout
+
+## Getting Started
+
+```bash
+npm install
+npm start
+```
+
+## Author
+
+**Muhammad Hassan** — Frontend Developer (React.js, Next.js, TypeScript)
+📍 Riyadh, Saudi Arabia · [Portfolio](https://portfolio-nextjs-iota-dusky.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hassan-merndev/)
